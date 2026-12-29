@@ -1,0 +1,80 @@
+site_name: Technical Writing Prompt Library
+site_description: Tested, documented LLM prompts for technical writing
+site_author: Nijanthan Elangovan
+site_url: https://nijanthan-elangovan.github.io/technical-writing-prompt-library/
+repo_url: https://github.com/nijanthan-elangovan/technical-writing-prompt-library
+repo_name: technical-writing-prompt-library
+edit_uri: edit/main/
+docs_dir: site_src
+exclude_docs: |
+  !templates/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: README.md
+  - Guides:
+      - Prompt anatomy: guides/prompt-anatomy.md
+      - Evaluation rubric: guides/evaluation-rubric.md
+      - Prompt template: templates/prompt-template.md
+      - Contributing: CONTRIBUTING.md
+  - Documentation:
+      - API reference generator: prompts/01-documentation/api-reference-generator.md
+      - Release notes writer: prompts/01-documentation/release-notes-writer.md
+      - Task-based procedure writer: prompts/01-documentation/procedure-writer.md
+      - Troubleshooting guide builder: prompts/01-documentation/troubleshooting-guide.md
+      - README generator: prompts/01-documentation/readme-generator.md
+  - Editing:
+      - Style guide enforcer: prompts/02-editing/style-guide-enforcer.md
+      - Plain-language rewriter: prompts/02-editing/plain-language-rewriter.md
+      - Simplified Technical English: prompts/02-editing/ste-converter.md
+      - Terminology checker: prompts/02-editing/terminology-checker.md
+  - Developer docs:
+      - Docstring writer: prompts/03-developer-docs/docstring-writer.md
+      - Changelog from commits: prompts/03-developer-docs/changelog-from-commits.md
+      - Error message writer: prompts/03-developer-docs/error-message-writer.md
+  - UX writing:
+      - Microcopy and UI text: prompts/04-ux-writing/microcopy.md
+  - Content strategy:
+      - Information architecture audit: prompts/05-content-strategy/ia-audit.md
+      - Documentation gap analysis: prompts/05-content-strategy/gap-analysis.md
+      - Audience persona builder: prompts/05-content-strategy/persona-builder.md
+  - Review and QA:
+      - Technical accuracy reviewer: prompts/06-review-qa/technical-accuracy-review.md
+      - Docs-as-tests validator: prompts/06-review-qa/docs-test-plan.md
+  - Localization:
+      - Localization readiness review: prompts/07-localization/l10n-readiness.md
+  - Knowledge capture:
+      - SME interview planner: prompts/08-knowledge-capture/sme-interview-planner.md
+      - Notes to knowledge base article: prompts/08-knowledge-capture/notes-to-kb-article.md
